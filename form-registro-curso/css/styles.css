@@ -1,0 +1,103 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #c6dce3;
+}
+
+/* Contenedor: centra todo en la pantalla */
+#contenido {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+}
+
+/* El formulario incluye el h3, así que se centran juntos */
+#form-registro {
+    width: 100%;
+    max-width: 420px;
+}
+
+#form-registro h1 {
+    text-align: center;
+    margin: 0 0 1rem;
+    font-size: clamp(1.2rem, 4vw, 1.6rem);
+    color: #222;
+}
+
+fieldset {
+    border: 1px solid #ab863f;
+    border-radius: 0.5em;
+    background-color: #fff;
+    padding: 1.25rem;
+    margin: 0;
+}
+
+legend {
+    padding: 0 0.5rem;
+    font-weight: bold;
+    color: #323232;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.3rem;
+    font-size: 0.95rem;
+    color: #333;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 0.6rem;
+    margin-bottom: 1rem;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    outline: none;
+    border-color: #2f6fed;
+    box-shadow: 0 0 0 3px rgba(47, 111, 237, 0.2);
+}
+
+input[type="submit"] {
+    width: 100%;
+    padding: 0.7rem;
+    border: none;
+    border-radius: 4px;
+    background-color: #ab863f;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+input[type="submit"]:hover {
+    background-color: #9f7c3a;
+}
+
+/* Pantallas muy pequeñas */
+@media (max-width: 480px) {
+    #contenido {
+        padding: 0.5rem;
+    }
+
+    fieldset {
+        padding: 1rem;
+    }
+}
