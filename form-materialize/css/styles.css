@@ -9,6 +9,19 @@
     width: 60%;
 }
 
+h1 {
+    font-size: 3.2rem;
+    text-align: center;
+    text-shadow: #616160 1px 0 10px;
+}
+
+fieldset {
+    border-radius: 0.5em;
+    border-color: #f60;
+    box-shadow: 4px 4px 7px 3px rgba(0, 0, 0, 0.3);
+    padding: 1em;
+}
+
 #btn-send {
     width: 100%;
 }
