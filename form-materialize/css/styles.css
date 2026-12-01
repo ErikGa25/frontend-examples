@@ -1,0 +1,20 @@
+.container-form {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container-form #row-form{
+    width: 60%;
+}
+
+#btn-send {
+    width: 100%;
+}
+
+@media (max-width: 480px) {
+   .container-form #row-form{
+        width: 100%;
+    }
+}
