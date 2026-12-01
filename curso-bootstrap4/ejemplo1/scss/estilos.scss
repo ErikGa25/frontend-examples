@@ -1,0 +1,13 @@
+/* PATRON DE COLORES */
+$texto: red;
+$principal: blue;
+$secundario: orange;
+
+/* Estilos de prueba */
+.container {
+    border: 1px solid red;
+}
+
+.row > * {
+    border: 1px solid green;
+}

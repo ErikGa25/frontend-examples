@@ -1,0 +1,10 @@
+/* PATRON DE COLORES */
+/* Estilos de prueba */
+.container {
+  border: 1px solid red;
+}
+
+.row > * {
+  border: 1px solid green;
+}
+/*# sourceMappingURL=estilos.css.map */
