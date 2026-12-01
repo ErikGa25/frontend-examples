@@ -1,0 +1,19 @@
+body {
+    background: #cf93ad;
+    background: radial-gradient(circle,rgba(207, 147, 173, 1) 0%, rgba(148, 187, 233, 1) 100%);
+}
+
+.form-main {
+    background-color: #f4f4f4;
+    border: 1px solid #75a7af;
+    border-radius: 1em;
+    padding: 1em;
+}
+
+.message-cl {
+    display: none;
+}
+
+.form-main button {
+    font-weight: bold;
+}

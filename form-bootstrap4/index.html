@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario con Bootstrap 4</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+        integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <div class="container d-flex justify-content-center align-items-center min-vh-100">
+        <form class="form-main">
+            <fieldset>
+                <legend>Ingrese los siguientes datos</legend>
+                <div class="form-group">
+                    <label for="inputEmail1">Correo:</label>
+                    <input type="text" class="form-control" id="inputEmail1" aria-describedby="emailHelp">
+                </div>
+
+                <div class="alert alert-danger message-cl" id="message-mail" role="alert"></div>
+
+                <div class="form-group">
+                    <label for="inputPassword">Contraseña:</label>
+                    <input type="password" class="form-control" id="inputPassword">
+                </div>
+
+                <div class="alert alert-danger message-cl" id="message-pass" role="alert"></div>
+
+                <div class="form-group">
+                    <label for="inputCPassword">Confirmar Contraseña:</label>
+                    <input type="password" class="form-control" id="inputCPassword">
+                </div>
+
+                <div class="alert alert-danger message-cl" id="message-pass-c" role="alert"></div>
+                
+                <button type="submit" class="btn btn-outline-info btn-block">Enviar</button>
+            </fieldset>
+
+            <div class="alert alert-success message-cl my-3 text-center" id="message-sucess" role="alert"></div>
+        </form>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"
+        integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct"
+        crossorigin="anonymous"></script>
+
+    <script src="js/validate.js"></script>
+</body>
+</html>
