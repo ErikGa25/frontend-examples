@@ -8,31 +8,43 @@ $(document).ready(function(){
 		const expNumeros = new RegExp(/^\d*$/); /* Verifica que solo se ingresen números */ 
 
 		if (expTexto.test($("#nombre").val())) {
-			alert('El campo nombre es obligatorio');
+			message('El campo nombre es obligatorio');
 			$("#nombre").focus();
 			return;
 		} else if ($("#telefono").val() == "") {
-			alert('El campo teléfono es obligatorio');
+			message('El campo teléfono es obligatorio');
 			$("#telefono").focus();
 			return;
 		} else if (!expNumeros.test($("#telefono").val())) {
-			alert('Sólo puede ingresar números');
+			message('Sólo puede ingresar números');
 			$("#telefono").focus();
 			return;
 		} else if ($("#correo").val() == "") {
-			alert('El campo correo es obligatorio');
+			message('El campo correo es obligatorio');
 			$("#correo").focus();
 			return;
 		} else if (!expEmail.test($("#correo").val())) {
-			alert('El formato del correo no es válido');
+			message('El formato del correo no es válido');
 			$("#correo").focus();
 			return;
 		} else if ($("#pass").val() == "") {
-			alert('El campo contraseña es obligatorio');
+			message('El campo contraseña es obligatorio');
 			$("#pass").focus();
 			return;
 		}
 
-        alert('REGISTRO EXITOSO!');
+        Swal.fire({
+            text: 'REGISTRO EXITOSO!',
+            icon: 'success',
+            confirmButtonText: 'Aceptar'
+        })
 	});
 });
+
+function message(texto) {
+    Swal.fire({
+        text: texto,
+        icon: 'error',
+        confirmButtonText: 'Regresar'
+    })
+}
