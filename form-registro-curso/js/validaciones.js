@@ -1,5 +1,6 @@
 $(document).ready(function(){
     $('#form-registro')[0].reset();
+	$("#nombre").focus();
 	$("#form-registro").on('submit', function (e) {
         e.preventDefault();
 
@@ -8,28 +9,28 @@ $(document).ready(function(){
 		const expNumeros = new RegExp(/^\d*$/); /* Verifica que solo se ingresen números */ 
 
 		if (expTexto.test($("#nombre").val())) {
-			message('El campo nombre es obligatorio');
 			$("#nombre").focus();
+			message('El campo nombre es obligatorio');
 			return;
 		} else if ($("#telefono").val() == "") {
-			message('El campo teléfono es obligatorio');
 			$("#telefono").focus();
+			message('El campo teléfono es obligatorio');
 			return;
 		} else if (!expNumeros.test($("#telefono").val())) {
-			message('Sólo puede ingresar números');
 			$("#telefono").focus();
+			message('Sólo puede ingresar números');
 			return;
 		} else if ($("#correo").val() == "") {
-			message('El campo correo es obligatorio');
 			$("#correo").focus();
+			message('El campo correo es obligatorio');
 			return;
 		} else if (!expEmail.test($("#correo").val())) {
-			message('El formato del correo no es válido');
 			$("#correo").focus();
+			message('El formato del correo no es válido');
 			return;
 		} else if ($("#pass").val() == "") {
-			message('El campo contraseña es obligatorio');
 			$("#pass").focus();
+			message('El campo contraseña es obligatorio');
 			return;
 		}
 

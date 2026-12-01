@@ -1,5 +1,6 @@
 $(document).ready(function() {
     $('.form-main')[0].reset();
+	$("#inputEmail1").focus();
 	$(".form-main").on('submit', function (e) {
         e.preventDefault();
 
