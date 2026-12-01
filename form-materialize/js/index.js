@@ -14,12 +14,15 @@ document.addEventListener('DOMContentLoaded', () => {
 		const expEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
         if(text_email.value.trim() === "") {
+            text_email.focus();
             message('El campo correo es obligatorio');
             return;
         } else if (!expEmail.test(text_email.value.trim())) {
+            text_email.focus();
             message('El formato del correo no es válido');
 			return;
 		} else if(text_pass.value.trim() === "") {
+            text_pass.focus();
             message('El campo contraseña es obligatorio');
             return;
         }
